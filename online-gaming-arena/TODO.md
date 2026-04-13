@@ -1,0 +1,1 @@
+- [x] 1. Run `npm install` to sync dependencies
