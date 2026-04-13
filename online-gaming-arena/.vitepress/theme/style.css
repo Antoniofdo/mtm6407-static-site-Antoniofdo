@@ -1,3 +1,4 @@
+/* Custom CSS variables for VitePress theme override - dark gaming theme colors */
 :root {
   --vp-c-brand-1: #7c3aed;
   --vp-c-brand-2: #a855f7;
@@ -78,6 +79,8 @@ body {
   padding: 2rem;
   border: 1px solid rgba(168,85,247,0.15);
 }
+
+/* Custom layout for guide pages - styled container with border glow */
 
 .section-title {
   margin-top: 2rem;

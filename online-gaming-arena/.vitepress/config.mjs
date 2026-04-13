@@ -1,4 +1,7 @@
+// Basic VitePress config for the site
+// Includes title, description, navigation, sidebar, social links, and footer
 import { defineConfig } from 'vitepress'
+
 
 export default defineConfig({
   title: 'Online Gaming Arena',
