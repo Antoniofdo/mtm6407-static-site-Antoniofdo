@@ -10,11 +10,8 @@ The goal of this website is to present informative content in a clear and organi
 
 ## Get in Touch
 
-You can place your own details here for school submission or personal portfolio use.
-
-**Example:**
-- Email: yourname@email.com
-- GitHub: github.com/yourusername
-- Portfolio: yourportfolio.com
+- Email: divinashfdo@hotmail.com
+- GitHub: https://github.com/Antoniofdo
+- Portfolio: https://antoniofdo.github.io/pixelhub/
 
 </GuideLayout>
